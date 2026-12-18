@@ -1,0 +1,28 @@
+:root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #080808; color: #f4f3ef; scroll-behavior: smooth; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, a { font: inherit; }
+button { cursor: pointer; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 28px clamp(24px, 5vw, 72px); color: #949494; font-size: 13px; }
+.brand { color: white; font-size: 23px; font-weight: 800; letter-spacing: -.12em; }
+.brand-star { color: #e9a65c; font-size: 12px; vertical-align: top; margin-left: 4px; }
+.hero { min-height: 88svh; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 7vh clamp(24px, 5vw, 72px) 22vh; }
+.eyebrow { color: #c08a53; font-size: 11px; font-weight: 600; letter-spacing: .16em; }
+h1 { margin: 22px 0; max-width: 900px; font-size: clamp(52px, 8vw, 118px); line-height: .96; letter-spacing: -.075em; font-weight: 600; }
+.intro { max-width: 420px; color: #aaa; font-size: clamp(16px, 2vw, 20px); line-height: 1.45; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 32px; }
+.actions button, .actions a, #replay { border: 1px solid #393939; border-radius: 9px; background: #202020; color: white; padding: 12px 18px; text-decoration: none; font-size: 14px; }
+.actions a { background: transparent; }
+.actions button:hover, .actions a:hover, #replay:hover { background: #333; }
+.space { min-height: 65svh; display: grid; place-items: center; color: #555; font-size: 13px; }
+.end { min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; padding: 20vh clamp(24px, 5vw, 72px) 0; }
+h2 { margin: 12px 0 0; font-size: clamp(34px, 5vw, 72px); font-weight: 550; letter-spacing: -.06em; }
+.end > p:not(.eyebrow) { color: #999; }
+#replay { align-self: flex-start; margin: 12px 0 24px; }
+.stage { position: relative; height: 246px; overflow: hidden; }
+#footer-canvas { position: absolute; right: 0; bottom: 0; width: 100%; pointer-events: none; }
+#idle-canvas { position: fixed; right: 0; bottom: 0; width: 210px; height: 144px; pointer-events: none; z-index: 5; }
+#mascot-button { position: fixed; right: 19px; bottom: 16px; width: 96px; height: 96px; z-index: 6; border: 0; background: transparent; touch-action: manipulation; }
+#mascot-button:focus-visible { outline: 2px solid #e9a65c; border-radius: 50%; }
+@media (max-width: 1023px) { .stage { height: 182px; } #idle-canvas, #mascot-button { display: none; } }
+@media (prefers-reduced-motion: reduce) { .stage, #idle-canvas, #mascot-button { display: none; } }

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080808" />
+    <title>Yemirades Mascot — Blade & Worm</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header class="topbar"><span class="brand">YM<span class="brand-star">✦</span></span><span>Interactive mascot study</span></header>
+      <section class="hero">
+        <p class="eyebrow">YEMIRADES · 2026</p>
+        <h1>A tiny guardian<br />with a big entrance.</h1>
+        <p class="intro">Move your pointer toward the mascot. Click it to try a blade move, then scroll down to meet the worm.</p>
+        <div class="actions">
+          <button id="play-move" type="button">Play a blade move</button>
+          <a href="#worm">Meet the worm ↓</a>
+        </div>
+      </section>
+      <section class="space" aria-hidden="true"><span>Keep scrolling</span></section>
+      <section class="end" id="worm">
+        <p class="eyebrow">THE FINALE</p>
+        <h2>And then the worm arrives.</h2>
+        <p>The animation starts when you reach the bottom.</p>
+        <button id="replay" type="button">Replay the worm</button>
+        <div id="stage" class="stage" aria-label="Mascot and worm animation">
+          <canvas id="footer-canvas" aria-hidden="true"></canvas>
+        </div>
+      </section>
+    </main>
+    <canvas id="idle-canvas" width="210" height="144" aria-hidden="true"></canvas>
+    <button id="mascot-button" type="button" aria-label="Play the next blade move. Shift-click to switch blades." title="Next move · Shift + click to switch blades"></button>
+  </body>
+</html>
