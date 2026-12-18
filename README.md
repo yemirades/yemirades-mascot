@@ -4,7 +4,7 @@ An interactive canvas mascot from [yemirades.cc](https://yemirades.cc/). The gua
 
 ![The guardian riding the worm](./preview.png)
 
-**[Watch the full animation](./showcase.mp4)** · **[Visit the portfolio](https://yemirades.cc/)**
+**[Try the live demo](https://yemirades.github.io/yemirades-mascot/)** · **[Watch the full animation](./showcase.mp4)** · **[Visit the portfolio](https://yemirades.cc/)**
 
 ## Try it locally
 
